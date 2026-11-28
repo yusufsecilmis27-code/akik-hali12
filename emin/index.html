@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="tr">
 <head>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Emin Seçilmiş Carpet · İletişim</title>
@@ -13,9 +14,7 @@
   <meta property="og:description" content="Toptan halı · İhracat. Telefon, WhatsApp, konum ve ürünler tek sayfada.">
   <meta property="og:url" content="https://eminsecilmiscarpet.com/emin/">
   <meta property="og:image" content="https://eminsecilmiscarpet.com/img/og.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@500;600;700;800&family=Tajawal:wght@500;700;800&family=Noto+Sans+Georgian:wght@500;700;800&display=swap" rel="stylesheet">
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2VMGYD68XT"></script>
   <script>
@@ -25,104 +24,176 @@
     gtag('config', 'G-2VMGYD68XT');
   </script>
   <style>
-    :root { --zemin: #0f0e0c; --kart: #1a1815; --kart-2: #211e1a; --cizgi: rgba(255,255,255,.08); --altin: #c9a464; --altin-koyu: #b8925a; --metin: #f4efe6; --soluk: rgba(244,239,230,.62); }
+    :root { --zemin: #faf8f4; --kart: #fff; --metin: #1b1716; --soluk: #77706a; --cizgi: #ebe6de;
+      --bordo: #5e3334; --bordo-2: #7a4244; --altin: #b8925a; --wa: #1fa855; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      min-height: 100vh; font-family: Manrope, Arial, sans-serif; color: var(--metin);
-      background: radial-gradient(120% 70% at 50% -10%, #2b251b 0%, var(--zemin) 55%) fixed, var(--zemin);
-      display: flex; justify-content: center;
-      padding: max(40px, env(safe-area-inset-top)) 18px max(32px, env(safe-area-inset-bottom));
-    }
-    main { width: 100%; max-width: 560px; }
+    body { font-family: Manrope, "Noto Sans Georgian", Arial, sans-serif; color: var(--metin); background: var(--zemin); }
+    html[dir="rtl"] body { font-family: Tajawal, Manrope, Arial, sans-serif; }
+    main { max-width: 520px; margin: 0 auto; padding-bottom: 34px; overflow: hidden; }
 
-    .bas { text-align: center; margin-bottom: 34px; }
-    .monogram { width: 92px; height: 92px; display: block; margin: 0 auto 18px; color: var(--altin); }
-    h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 700; letter-spacing: .04em; line-height: .95; font-size: clamp(46px, 13vw, 72px); }
-    h1 small { display: block; margin-top: 10px; font-family: Manrope, Arial, sans-serif; font-size: 15px; font-weight: 800; letter-spacing: .5em; color: var(--altin); padding-left: .5em; }
-    .alt-yazi { margin-top: 18px; color: var(--soluk); font-size: 16px; line-height: 1.6; }
-    .alt-yazi b { color: var(--metin); font-weight: 800; display: block; font-size: 18px; margin-bottom: 2px; }
+    /* Üst: sitedeki halı fotoğrafı + logo */
+    .ust { position: relative; height: 250px; background: url(../img/o/hero/3.webp) center 60% / cover; }
+    .ust::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,16,14,.72), rgba(20,16,14,.25) 55%, rgba(250,248,244,0) 100%); }
+    .site-logo { position: absolute; z-index: 2; top: 66px; left: 50%; transform: translateX(-50%); width: 230px; color: #fff; }
+    .diller { position: absolute; z-index: 2; top: 14px; left: 50%; transform: translateX(-50%); direction: ltr; display: flex; gap: 4px; background: rgba(0,0,0,.35);
+      border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 3px; backdrop-filter: blur(6px); }
+    .diller button { border: 0; background: none; color: #fff; font: 800 12px Manrope, Arial; letter-spacing: .04em; padding: 6px 10px; border-radius: 999px; cursor: pointer; }
+    .diller button[aria-pressed="true"] { background: #fff; color: var(--bordo); }
 
-    .liste { display: grid; gap: 14px; }
-    .buton {
-      display: flex; align-items: center; gap: 16px; padding: 14px 18px 14px 14px; text-decoration: none; color: var(--metin);
-      background: linear-gradient(180deg, var(--kart-2), var(--kart)); border: 1px solid var(--cizgi); border-radius: 20px;
-      box-shadow: 0 10px 24px rgba(0,0,0,.35); transition: transform .15s ease, border-color .15s ease;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .buton:active { transform: scale(.98); }
-    .buton:hover { border-color: rgba(201,164,100,.45); }
-    .ikon { width: 52px; height: 52px; flex: none; border-radius: 14px; display: grid; place-items: center;
-      background: linear-gradient(180deg, #2c2720, #1d1a16); border: 1px solid rgba(201,164,100,.22); }
-    .ikon svg { width: 24px; height: 24px; color: var(--altin); }
+    /* Kartvizit gibi isim kartı */
+    .kartvizit { position: relative; z-index: 3; margin: -58px 16px 0; background: var(--kart); border-radius: 22px; padding: 24px 22px 22px;
+      box-shadow: 0 18px 40px rgba(60,30,30,.14); border: 1px solid var(--cizgi); }
+    .kv-ust { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .akik { width: 108px; flex: none; }
+    .isim { text-align: end; }
+    .isim { min-width: 0; }
+    .isim b { display: block; color: var(--bordo); font-size: 23px; font-weight: 800; letter-spacing: -.01em; }
+    .isim b span { text-transform: uppercase; }
+    .isim i { display: block; font-style: normal; font-family: Tajawal, Arial; color: var(--bordo-2); font-size: 18px; margin-top: 2px; }
+    .gorev { display: block; font-size: 12.5px; color: var(--soluk); font-weight: 700; margin-top: 4px; }
+    .kv-cizgi { height: 1px; background: linear-gradient(90deg, transparent, var(--altin), transparent); margin: 18px 0 14px; }
+    .kv-alt { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px 10px; font-size: 13px; }
+    .kv-alt a { color: var(--bordo); font-weight: 800; text-decoration: none; font-size: 17px; direction: ltr; }
+    .kv-alt span { color: var(--soluk); font-weight: 700; direction: ltr; }
+
+    /* Butonlar: sitedeki kart stili */
+    .liste { display: grid; gap: 10px; margin: 18px 16px 0; }
+    .buton { display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: var(--kart); border: 1px solid var(--cizgi);
+      border-radius: 16px; text-decoration: none; color: var(--metin); box-shadow: 0 4px 14px rgba(0,0,0,.04); }
+    .ikon { width: 44px; height: 44px; flex: none; border-radius: 12px; display: grid; place-items: center; background: #f6efe9; color: var(--bordo); }
+    .ikon svg { width: 22px; height: 22px; }
     .yazi { flex: 1; min-width: 0; }
-    .yazi b { display: block; font-size: 17px; font-weight: 800; }
-    .yazi span { display: block; font-size: 13.5px; color: var(--soluk); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .ok { width: 20px; height: 20px; color: var(--altin); flex: none; }
-    .buton.wa .ikon { background: linear-gradient(180deg, #1fa855, #178a45); border-color: transparent; }
-    .buton.wa .ikon svg { color: #fff; }
+    .yazi b { display: block; font-size: 15.5px; font-weight: 800; }
+    .yazi span { display: block; font-size: 12.5px; color: var(--soluk); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ok { width: 18px; height: 18px; color: var(--altin); flex: none; }
+    html[dir="rtl"] .ok { transform: scaleX(-1); }
+    .buton.wa { background: var(--wa); border-color: var(--wa); color: #fff; box-shadow: 0 10px 22px rgba(31,168,85,.28); }
+    .buton.wa .ikon { background: rgba(255,255,255,.18); color: #fff; }
+    .buton.wa .yazi span, .buton.wa .ok { color: rgba(255,255,255,.85); }
 
-    .alt { margin-top: 30px; text-align: center; color: var(--soluk); font-size: 13px; line-height: 1.7; }
-    .alt a { color: var(--altin); text-decoration: none; font-weight: 700; }
+    /* Ürünler: sitedeki ürünler */
+    .baslik { display: flex; justify-content: space-between; align-items: baseline; margin: 28px 18px 12px; }
+    .baslik h2 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 30px; color: var(--bordo); }
+    html[dir="rtl"] .baslik h2 { font-family: Tajawal, Arial; font-size: 24px; }
+    .baslik a { font-size: 13px; font-weight: 800; color: var(--altin); text-decoration: none; }
+    .urunler { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 16px; }
+    .urun { background: var(--kart); border: 1px solid var(--cizgi); border-radius: 16px; overflow: hidden; text-decoration: none; color: var(--metin); }
+    .urun div { aspect-ratio: 4 / 5; background-size: cover; background-position: center; }
+    .urun b { display: block; padding: 10px 12px 12px; font-size: 13.5px; font-weight: 800; line-height: 1.25; }
+
+    .alt { margin: 26px 18px 0; text-align: center; color: var(--soluk); font-size: 12.5px; line-height: 1.7; }
+    .alt b { color: var(--bordo); display: block; font-size: 13px; }
   </style>
 </head>
 <body>
 <main>
-  <header class="bas">
-    <svg class="monogram" viewBox="0 0 90 90" aria-hidden="true">
-      <polygon points="45,4 86,45 45,86 4,45" fill="none" stroke="currentColor" stroke-width="2"/>
-      <polygon points="45,13 77,45 45,77 13,45" fill="none" stroke="currentColor" stroke-width="1" opacity=".6"/>
-      <text x="45" y="55" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="30" font-weight="700" fill="#f4efe6">ES</text>
+  <header class="ust">
+    <svg class="site-logo" direction="ltr" style="direction:ltr" viewBox="0 0 360 90" role="img" aria-label="Emin Seçilmiş Carpet">
+      <polygon points="45,6 84,45 45,84 6,45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <polygon points="45,14 76,45 45,76 14,45" fill="none" stroke="#d9b98a" stroke-width="1"/>
+      <text x="45" y="55" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="30" font-weight="700" fill="currentColor">ES</text>
+      <line x1="104" y1="18" x2="104" y2="72" stroke="#d9b98a" stroke-width="1"/>
+      <text x="122" y="47" font-family="'Cormorant Garamond', Georgia, serif" font-size="36" font-weight="600" fill="currentColor">Emin Seçilmiş</text>
+      <text x="123" y="70" font-family="Manrope, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="9.5" fill="#d9b98a">CARPET</text>
     </svg>
-    <h1>EMİN SEÇİLMİŞ<small>CARPET</small></h1>
-    <p class="alt-yazi"><b>Emin Seçilmiş</b>Toptan Halı · İhracat<br>Gaziantep, Türkiye</p>
+    <div class="diller" id="diller">
+      <button data-d="tr">TR</button><button data-d="en">EN</button><button data-d="ar">AR</button><button data-d="ru">RU</button><button data-d="fr">FR</button><button data-d="ka">KA</button>
+    </div>
   </header>
 
+  <section class="kartvizit">
+    <div class="kv-ust">
+      <img class="akik" src="../img/logo.png" alt="Akik Halı San. ve Tic. Ltd. Şti.">
+      <div class="isim"><b>Emin <span>Seçilmiş</span></b><i>امين سجلمش</i><span class="gorev" data-t="gorev"></span></div>
+    </div>
+    <div class="kv-cizgi"></div>
+    <div class="kv-alt"><a href="tel:+905445361033">+90 544 536 10 33</a><span>eminsecilmiscarpet.com</span></div>
+  </section>
+
   <nav class="liste">
+    <a class="buton wa" id="wa" href="https://wa.me/905445361033" target="_blank" rel="noopener">
+      <span class="ikon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.3 3.7C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.2z"/></svg></span>
+      <span class="yazi"><b>WhatsApp</b><span data-t="waAlt"></span></span>
+      <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
     <a class="buton" href="tel:+905445361033">
       <span class="ikon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>
-      <span class="yazi"><b>Telefon</b><span>0544 536 10 33</span></span>
+      <span class="yazi"><b data-t="ara"></b><span dir="ltr">0544 536 10 33</span></span>
       <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
     </a>
-
-    <a class="buton wa" href="https://wa.me/905445361033" target="_blank" rel="noopener">
-      <span class="ikon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.3 3.7C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.2z"/></svg></span>
-      <span class="yazi"><b>WhatsApp</b><span>Hemen yazın</span></span>
-      <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
-    </a>
-
-    <a class="buton" href="https://wa.me/905445361033?text=Merhaba%2C%20%C3%BCr%C3%BCnleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+    <a class="buton" id="mesaj" href="#" target="_blank" rel="noopener">
       <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></span>
-      <span class="yazi"><b>Ürünler için mesaj gönder</b><span>Fiyat ve bilgi alın</span></span>
+      <span class="yazi"><b data-t="mesaj"></b><span data-t="mesajAlt"></span></span>
       <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
     </a>
-
-    <a class="buton" href="https://eminsecilmiscarpet.com/tr/urunler/">
-      <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
-      <span class="yazi"><b>Ürünlerimiz</b><span>Seri üretim ve spot halılar</span></span>
-      <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
-    </a>
-
     <a class="buton" href="https://maps.app.goo.gl/fp7Eg1e1rHSJkNJf9" target="_blank" rel="noopener">
       <span class="ikon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
-      <span class="yazi"><b>Konum</b><span>Başpınar OSB, Şehitkamil / Gaziantep</span></span>
+      <span class="yazi"><b data-t="konum"></b><span>Başpınar OSB, Şehitkamil / Gaziantep</span></span>
       <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
     </a>
-
-    <a class="buton" href="https://eminsecilmiscarpet.com/">
+    <a class="buton" id="site" href="https://eminsecilmiscarpet.com/tr/">
       <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span>
-      <span class="yazi"><b>Web sitemiz</b><span>eminsecilmiscarpet.com</span></span>
+      <span class="yazi"><b data-t="site"></b><span>eminsecilmiscarpet.com</span></span>
       <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
     </a>
-
     <a class="buton" href="emin-secilmis.vcf" download>
       <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M19 8v6M16 11h6"/></svg></span>
-      <span class="yazi"><b>Rehbere kaydet</b><span>Numarayı telefonunuza ekleyin</span></span>
+      <span class="yazi"><b data-t="rehber"></b><span data-t="rehberAlt"></span></span>
       <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
     </a>
   </nav>
 
-  <p class="alt">Vali Muammer Güler Blv. OSB 2. Bölge No: 28/A<br>Başpınar OSB, 27600 Şehitkamil / Gaziantep<br><a href="https://eminsecilmiscarpet.com/">eminsecilmiscarpet.com</a></p>
+  <div class="baslik"><h2 data-t="urunler"></h2><a id="tumu" href="https://eminsecilmiscarpet.com/tr/urunler/" data-t="tumu"></a></div>
+  <div class="urunler">
+    <a class="urun" data-u="aks-011" href="#"><div style="background-image:url(img/ihracat.jpg)"></div><b data-t="u1"></b></a>
+    <a class="urun" data-u="aks-010" href="#"><div style="background-image:url(../img/o/seri/yapboz-01.webp)"></div><b data-t="u2"></b></a>
+    <a class="urun" data-u="aks-012" href="#"><div style="background-image:url(../img/o/seri/aks-012-01.webp)"></div><b data-t="u3"></b></a>
+    <a class="urun" data-u="aks-001" href="#"><div style="background-image:url(../img/o/seri/gorsel-04.webp)"></div><b data-t="u4"></b></a>
+  </div>
+
+  <footer class="alt"><b>Akik Halı San. ve Tic. Ltd. Şti.</b>Vali Muammer Güler Blv. OSB 2. Bölge No: 28/A<br>Başpınar OSB, 27600 Şehitkamil / Gaziantep</footer>
 </main>
+
+<script>
+  const T = {
+    tr: { gorev: "Kurucu · Toptan Halı ve İhracat", waAlt: "Hemen yazın", ara: "Telefonla ara", mesaj: "Ürünler için mesaj gönder", mesajAlt: "Fiyat ve bilgi alın",
+      konum: "Konum ve yol tarifi", site: "Web sitemiz", rehber: "Rehbere kaydet", rehberAlt: "Numarayı telefonunuza ekleyin", urunler: "Ürünlerimiz", tumu: "Tümünü gör →",
+      u1: "İhracata Özel Seri", u2: "Yapboz Halı", u3: "Seri Üretim Polip Halı", u4: "Akik Saraylı Mercan", wa: "Merhaba, ürünleriniz hakkında bilgi almak istiyorum." },
+    en: { gorev: "Founder · Wholesale Carpets & Export", waAlt: "Message us now", ara: "Call", mesaj: "Ask about products", mesajAlt: "Get prices and details",
+      konum: "Location & directions", site: "Our website", rehber: "Save contact", rehberAlt: "Add our number to your phone", urunler: "Our products", tumu: "See all →",
+      u1: "Export Series", u2: "Puzzle Rug", u3: "Mass Production Polyp Carpet", u4: "Akik Palace Coral", wa: "Hello, I would like to get information about your products." },
+    ar: { gorev: "المؤسس · سجاد بالجملة وتصدير", waAlt: "راسلنا الآن", ara: "اتصل بنا", mesaj: "استفسر عن المنتجات", mesajAlt: "اطلب الأسعار والتفاصيل",
+      konum: "الموقع والاتجاهات", site: "موقعنا الإلكتروني", rehber: "حفظ جهة الاتصال", rehberAlt: "أضف رقمنا إلى هاتفك", urunler: "منتجاتنا", tumu: "عرض الكل ←",
+      u1: "سلسلة خاصة بالتصدير", u2: "سجاد بازل", u3: "سجاد بوليب إنتاج متسلسل", u4: "أكيك سارايلي مرجان", wa: "مرحبًا، أود الحصول على معلومات حول منتجاتكم." },
+    ru: { gorev: "Основатель · Оптовые ковры и экспорт", waAlt: "Напишите нам", ara: "Позвонить", mesaj: "Спросить о товарах", mesajAlt: "Цены и подробности",
+      konum: "Адрес и маршрут", site: "Наш сайт", rehber: "Сохранить контакт", rehberAlt: "Добавьте наш номер в телефон", urunler: "Наша продукция", tumu: "Смотреть все →",
+      u1: "Экспортная серия", u2: "Ковёр-пазл", u3: "Серийный ковёр полип", u4: "Akik Palace Coral", wa: "Здравствуйте, хочу получить информацию о вашей продукции." },
+    fr: { gorev: "Fondateur · Tapis en gros et export", waAlt: "Écrivez-nous", ara: "Appeler", mesaj: "Demander nos produits", mesajAlt: "Prix et informations",
+      konum: "Adresse et itinéraire", site: "Notre site web", rehber: "Enregistrer le contact", rehberAlt: "Ajoutez notre numéro", urunler: "Nos produits", tumu: "Tout voir →",
+      u1: "Série Export", u2: "Tapis puzzle", u3: "Tapis polypropylène en série", u4: "Akik Palace Coral", wa: "Bonjour, je souhaite des informations sur vos produits." },
+    ka: { gorev: "დამფუძნებელი · ხალიჩები საბითუმოდ და ექსპორტი", waAlt: "მოგვწერეთ", ara: "დარეკვა", mesaj: "პროდუქციის შესახებ", mesajAlt: "ფასები და დეტალები",
+      konum: "მისამართი და მარშრუტი", site: "ჩვენი ვებსაიტი", rehber: "კონტაქტის შენახვა", rehberAlt: "დაამატეთ ნომერი ტელეფონში", urunler: "ჩვენი პროდუქცია", tumu: "ყველა →",
+      u1: "საექსპორტო სერია", u2: "პაზლ ხალიჩა", u3: "სერიული პოლიპ ხალიჩა", u4: "Akik Palace Coral", wa: "გამარჯობა, მსურს ინფორმაცია თქვენი პროდუქციის შესახებ." }
+  };
+  const SITE = "https://eminsecilmiscarpet.com/";
+  function dilSec(d) {
+    const t = T[d] || T.tr;
+    document.documentElement.lang = d;
+    document.documentElement.dir = d === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll("[data-t]").forEach((e) => { e.textContent = t[e.dataset.t]; });
+    document.querySelectorAll("#diller button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.d === d));
+    document.getElementById("mesaj").href = "https://wa.me/905445361033?text=" + encodeURIComponent(t.wa);
+    document.getElementById("site").href = SITE + d + "/";
+    const yol = d === "tr" ? "/urunler/" : "/products/";
+    document.getElementById("tumu").href = SITE + d + yol;
+    document.querySelectorAll(".urun").forEach((a) => { a.href = SITE + d + yol + a.dataset.u + "/"; });
+    try { localStorage.setItem("emin-dil", d); } catch (e) {}
+  }
+  document.getElementById("diller").addEventListener("click", (e) => { if (e.target.dataset.d) dilSec(e.target.dataset.d); });
+  let ilk = new URLSearchParams(location.search).get("dil");
+  try { ilk = ilk || localStorage.getItem("emin-dil"); } catch (e) {}
+  if (!ilk) { const n = (navigator.language || "tr").slice(0, 2); ilk = T[n] ? n : "en"; }
+  dilSec(T[ilk] ? ilk : "tr");
+</script>
 </body>
 </html>
