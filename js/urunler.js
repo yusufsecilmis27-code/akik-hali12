@@ -27,6 +27,12 @@
   NOT: Ürün kodları (AKS-..., SPT-...) geçicidir; gerçek kodlarla değiştirin.
 */
 const URUNLER = [
+  // Ürün Ekle uygulamasından eklendi (28.11.2026, Emin Seçilmiş)
+  { kod: "AKS-013", ad: "Polyester Coken fılos.2100kılogram.serı urun 440bın poyınt20lanset", tur: "Makine Halısı", malzeme: "", renk: "",
+    ebatlar: ["İstenilen ebatta üretim"], etiket: "seri", desenli: true,
+    gorseller: ["img/seri/aks-013-01.jpg","img/seri/aks-013-02.jpg","img/seri/aks-013-03.jpg","img/seri/aks-013-04.jpg","img/seri/aks-013-05.jpg","img/seri/aks-013-06.jpg","img/seri/aks-013-07.jpg","img/seri/aks-013-08.jpg","img/seri/aks-013-09.jpg","img/seri/aks-013-10.jpg","img/seri/aks-013-11.jpg","img/seri/aks-013-12.jpg","img/seri/aks-013-13.jpg","img/seri/aks-013-14.jpg","img/seri/aks-013-15.jpg","img/seri/aks-013-16.jpg","img/seri/aks-013-17.jpg","img/seri/aks-013-18.jpg","img/seri/aks-013-19.jpg","img/seri/aks-013-20.jpg","img/seri/aks-013-21.jpg","img/seri/aks-013-22.jpg","img/seri/aks-013-23.jpg","img/seri/aks-013-24.jpg","img/seri/aks-013-25.jpg","img/seri/aks-013-26.jpg","img/seri/aks-013-27.jpg","img/seri/aks-013-28.jpg","img/seri/aks-013-29.jpg","img/seri/aks-013-30.jpg"],
+    aciklama: { tr: "", en: "" } },
+
   // Ürün Ekle uygulamasından eklendi (27.11.2026, Emin Seçilmiş)
   { kod: "AKS-012", ad: "Seri Üretim 2,400 Kg/m² Polip", adEn: "Mass Production Polyp Carpet", tur: "Makine Halısı", malzeme: "", renk: "",
     ebatlar: ["160x230","200x290"], etiket: "seri", desenli: true,
