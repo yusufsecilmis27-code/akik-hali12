@@ -3,6 +3,7 @@
 <head>
 
   <meta charset="utf-8">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Emin Seçilmiş Carpet · İletişim</title>
   <meta name="description" content="Emin Seçilmiş Carpet – toptan halı ve ihracat. Telefon, WhatsApp, konum ve ürünler tek sayfada.">
@@ -34,11 +35,40 @@
     /* Üst: sitedeki halı fotoğrafı + logo */
     .ust { position: relative; height: 250px; background: url(../img/o/hero/3.webp) center 60% / cover; }
     .ust::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,16,14,.72), rgba(20,16,14,.25) 55%, rgba(250,248,244,0) 100%); }
-    .site-logo { position: absolute; z-index: 2; top: 66px; left: 50%; transform: translateX(-50%); width: 230px; color: #fff; }
-    .diller { position: absolute; z-index: 2; top: 14px; left: 50%; transform: translateX(-50%); direction: ltr; display: flex; gap: 4px; background: rgba(0,0,0,.35);
-      border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 3px; backdrop-filter: blur(6px); }
-    .diller button { border: 0; background: none; color: #fff; font: 800 12px Manrope, Arial; letter-spacing: .04em; padding: 6px 10px; border-radius: 999px; cursor: pointer; }
-    .diller button[aria-pressed="true"] { background: #fff; color: var(--bordo); }
+    .site-logo { position: absolute; z-index: 2; top: 52px; left: 50%; transform: translateX(-50%); width: 230px; color: #fff; }
+    /* Dil şeridi: en üstte, belirgin */
+    .dil-serit { background: var(--bordo); color: #fff; padding: 10px 12px 12px; direction: ltr; }
+    .dil-etiket { display: flex; align-items: center; justify-content: center; gap: 7px; font: 800 11.5px Manrope, Tajawal, Arial; letter-spacing: .08em;
+      color: #f1dcc0; margin-bottom: 8px; text-transform: uppercase; }
+    .dil-etiket svg { width: 16px; height: 16px; }
+    .diller { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+    .diller button { border: 1.5px solid rgba(255,255,255,.28); background: rgba(255,255,255,.08); color: #fff; font: 800 12.5px Manrope, Arial;
+      padding: 7px 0 6px; border-radius: 12px; cursor: pointer; display: grid; justify-items: center; gap: 4px; }
+    .diller .fi { width: 26px; height: 19px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.15); background-size: cover; }
+    .diller button[aria-pressed="true"] { background: #fff; color: var(--bordo); border-color: #fff; box-shadow: 0 0 0 3px rgba(217,185,138,.55); }
+
+    /* İlk açılış dil kutusu */
+    .kutu { position: fixed; inset: 0; z-index: 50; background: rgba(20,14,14,.62); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 18px; }
+    .kutu.acik { display: flex; }
+    .kutu-ic { width: 100%; max-width: 380px; background: var(--zemin); border-radius: 24px; padding: 22px 18px 18px; text-align: center; box-shadow: 0 30px 70px rgba(0,0,0,.4); direction: ltr; }
+    .kutu-ic svg.kutu-logo { width: 190px; color: var(--bordo); }
+    .kutu-ic h3 { font: 800 19px Manrope, Arial; color: var(--metin); margin-top: 14px; }
+    .kutu-ic p { font: 600 13px/1.6 Manrope, Tajawal, "Noto Sans Georgian", Arial; color: var(--soluk); margin-top: 4px; }
+    .kutu-ic .secenek { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 16px; }
+    .kutu-ic .secenek button { display: flex; align-items: center; gap: 10px; background: #fff; border: 1.5px solid var(--cizgi); border-radius: 14px; padding: 13px 12px;
+      font: 800 15px Manrope, Tajawal, "Noto Sans Georgian", Arial; color: var(--metin); cursor: pointer; text-align: start; position: relative; }
+    .kutu-ic .secenek .fi { width: 28px; height: 21px; border-radius: 3px; flex: none; box-shadow: 0 0 0 1px rgba(0,0,0,.1); background-size: cover; }
+    .kutu-ic .secenek button.oneri { border-color: var(--bordo); box-shadow: 0 0 0 3px rgba(94,51,52,.15); }
+    .kutu-ic .secenek button.oneri::after { content: "✓"; position: absolute; top: -8px; right: -6px; width: 22px; height: 22px; border-radius: 50%; background: var(--bordo); color: #fff;
+      font-size: 12px; display: grid; place-items: center; }
+
+    /* Aşağı kaydır ibaresi */
+    .kaydir { position: fixed; z-index: 20; left: 50%; bottom: 18px; transform: translateX(-50%); display: flex; align-items: center; gap: 10px; white-space: nowrap;
+      background: var(--bordo); color: #fff; border: 0; border-radius: 999px; padding: 12px 20px 12px 16px; font: 800 14px Manrope, Tajawal, "Noto Sans Georgian", Arial;
+      box-shadow: 0 12px 28px rgba(60,20,20,.35); cursor: pointer; transition: opacity .3s, transform .3s; }
+    .kaydir svg { width: 20px; height: 20px; animation: zipla 1.4s ease-in-out infinite; }
+    .kaydir.gizli { opacity: 0; pointer-events: none; transform: translate(-50%, 20px); }
+    @keyframes zipla { 0%,100% { transform: translateY(-2px); } 50% { transform: translateY(4px); } }
 
     /* Kartvizit gibi isim kartı */
     .kartvizit { position: relative; z-index: 3; margin: -58px 16px 0; background: var(--kart); border-radius: 22px; padding: 24px 22px 22px;
@@ -87,6 +117,12 @@
 </head>
 <body>
 <main>
+  <div class="dil-serit">
+    <div class="dil-etiket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg> Dil · Language · اللغة · Язык</div>
+    <div class="diller" id="diller">
+      <button data-d="tr"><span class="fi fi-tr"></span>TR</button><button data-d="en"><span class="fi fi-gb"></span>EN</button><button data-d="ar"><span class="fi fi-sa"></span>AR</button><button data-d="ru"><span class="fi fi-ru"></span>RU</button><button data-d="fr"><span class="fi fi-fr"></span>FR</button><button data-d="ka"><span class="fi fi-ge"></span>KA</button>
+    </div>
+  </div>
   <header class="ust">
     <svg class="site-logo" direction="ltr" style="direction:ltr" viewBox="0 0 360 90" role="img" aria-label="Emin Seçilmiş Carpet">
       <polygon points="45,6 84,45 45,84 6,45" fill="none" stroke="currentColor" stroke-width="1.5"/>
@@ -96,9 +132,6 @@
       <text x="122" y="47" font-family="'Cormorant Garamond', Georgia, serif" font-size="36" font-weight="600" fill="currentColor">Emin Seçilmiş</text>
       <text x="123" y="70" font-family="Manrope, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="9.5" fill="#d9b98a">CARPET</text>
     </svg>
-    <div class="diller" id="diller">
-      <button data-d="tr">TR</button><button data-d="en">EN</button><button data-d="ar">AR</button><button data-d="ru">RU</button><button data-d="fr">FR</button><button data-d="ka">KA</button>
-    </div>
   </header>
 
   <section class="kartvizit">
@@ -143,7 +176,7 @@
     </a>
   </nav>
 
-  <div class="baslik"><h2 data-t="urunler"></h2><a id="tumu" href="https://eminsecilmiscarpet.com/tr/urunler/" data-t="tumu"></a></div>
+  <div class="baslik" id="urunler-baslik"><h2 data-t="urunler"></h2><a id="tumu" href="https://eminsecilmiscarpet.com/tr/urunler/" data-t="tumu"></a></div>
   <div class="urunler">
     <a class="urun" data-u="aks-011" href="#"><div style="background-image:url(img/ihracat.jpg)"></div><b data-t="u1"></b></a>
     <a class="urun" data-u="aks-010" href="#"><div style="background-image:url(../img/o/seri/yapboz-01.webp)"></div><b data-t="u2"></b></a>
@@ -154,24 +187,46 @@
   <footer class="alt"><b>Akik Halı San. ve Tic. Ltd. Şti.</b>Vali Muammer Güler Blv. OSB 2. Bölge No: 28/A<br>Başpınar OSB, 27600 Şehitkamil / Gaziantep</footer>
 </main>
 
+<button class="kaydir" id="kaydir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><span data-t="kaydir"></span></button>
+
+<div class="kutu" id="kutu" role="dialog" aria-modal="true">
+  <div class="kutu-ic">
+    <svg class="kutu-logo" direction="ltr" style="direction:ltr" viewBox="0 0 360 90" role="img" aria-label="Emin Seçilmiş Carpet">
+      <polygon points="45,6 84,45 45,84 6,45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <polygon points="45,14 76,45 45,76 14,45" fill="none" stroke="#b8925a" stroke-width="1"/>
+      <text x="45" y="55" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="30" font-weight="700" fill="currentColor">ES</text>
+      <line x1="104" y1="18" x2="104" y2="72" stroke="#b8925a" stroke-width="1"/>
+      <text x="122" y="47" font-family="'Cormorant Garamond', Georgia, serif" font-size="36" font-weight="600" fill="currentColor">Emin Seçilmiş</text>
+      <text x="123" y="70" font-family="Manrope, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="9.5" fill="#b8925a">CARPET</text>
+    </svg>
+    <h3>Choose your language</h3>
+    <p>Dilinizi seçin · اختر لغتك · Выберите язык<br>Choisissez votre langue · აირჩიეთ ენა</p>
+    <div class="secenek" id="secenek">
+      <button data-d="tr"><span class="fi fi-tr"></span>Türkçe</button><button data-d="en"><span class="fi fi-gb"></span>English</button>
+      <button data-d="ar"><span class="fi fi-sa"></span>العربية</button><button data-d="ru"><span class="fi fi-ru"></span>Русский</button>
+      <button data-d="fr"><span class="fi fi-fr"></span>Français</button><button data-d="ka"><span class="fi fi-ge"></span>ქართული</button>
+    </div>
+  </div>
+</div>
+
 <script>
   const T = {
-    tr: { gorev: "Kurucu · Toptan Halı ve İhracat", waAlt: "Hemen yazın", ara: "Telefonla ara", mesaj: "Ürünler için mesaj gönder", mesajAlt: "Fiyat ve bilgi alın",
+    tr: { kaydir: "Ürünlerimizi görmek için aşağı kaydırın", gorev: "Kurucu · Toptan Halı ve İhracat", waAlt: "Hemen yazın", ara: "Telefonla ara", mesaj: "Ürünler için mesaj gönder", mesajAlt: "Fiyat ve bilgi alın",
       konum: "Konum ve yol tarifi", site: "Web sitemiz", rehber: "Rehbere kaydet", rehberAlt: "Numarayı telefonunuza ekleyin", urunler: "Ürünlerimiz", tumu: "Tümünü gör →",
       u1: "İhracata Özel Seri", u2: "Yapboz Halı", u3: "Seri Üretim Polip Halı", u4: "Akik Saraylı Mercan", wa: "Merhaba, ürünleriniz hakkında bilgi almak istiyorum." },
-    en: { gorev: "Founder · Wholesale Carpets & Export", waAlt: "Message us now", ara: "Call", mesaj: "Ask about products", mesajAlt: "Get prices and details",
+    en: { kaydir: "Scroll down to see our products", gorev: "Founder · Wholesale Carpets & Export", waAlt: "Message us now", ara: "Call", mesaj: "Ask about products", mesajAlt: "Get prices and details",
       konum: "Location & directions", site: "Our website", rehber: "Save contact", rehberAlt: "Add our number to your phone", urunler: "Our products", tumu: "See all →",
       u1: "Export Series", u2: "Puzzle Rug", u3: "Mass Production Polyp Carpet", u4: "Akik Palace Coral", wa: "Hello, I would like to get information about your products." },
-    ar: { gorev: "المؤسس · سجاد بالجملة وتصدير", waAlt: "راسلنا الآن", ara: "اتصل بنا", mesaj: "استفسر عن المنتجات", mesajAlt: "اطلب الأسعار والتفاصيل",
+    ar: { kaydir: "مرّر للأسفل لمشاهدة منتجاتنا", gorev: "المؤسس · سجاد بالجملة وتصدير", waAlt: "راسلنا الآن", ara: "اتصل بنا", mesaj: "استفسر عن المنتجات", mesajAlt: "اطلب الأسعار والتفاصيل",
       konum: "الموقع والاتجاهات", site: "موقعنا الإلكتروني", rehber: "حفظ جهة الاتصال", rehberAlt: "أضف رقمنا إلى هاتفك", urunler: "منتجاتنا", tumu: "عرض الكل ←",
       u1: "سلسلة خاصة بالتصدير", u2: "سجاد بازل", u3: "سجاد بوليب إنتاج متسلسل", u4: "أكيك سارايلي مرجان", wa: "مرحبًا، أود الحصول على معلومات حول منتجاتكم." },
-    ru: { gorev: "Основатель · Оптовые ковры и экспорт", waAlt: "Напишите нам", ara: "Позвонить", mesaj: "Спросить о товарах", mesajAlt: "Цены и подробности",
+    ru: { kaydir: "Листайте вниз, чтобы увидеть товары", gorev: "Основатель · Оптовые ковры и экспорт", waAlt: "Напишите нам", ara: "Позвонить", mesaj: "Спросить о товарах", mesajAlt: "Цены и подробности",
       konum: "Адрес и маршрут", site: "Наш сайт", rehber: "Сохранить контакт", rehberAlt: "Добавьте наш номер в телефон", urunler: "Наша продукция", tumu: "Смотреть все →",
       u1: "Экспортная серия", u2: "Ковёр-пазл", u3: "Серийный ковёр полип", u4: "Akik Palace Coral", wa: "Здравствуйте, хочу получить информацию о вашей продукции." },
-    fr: { gorev: "Fondateur · Tapis en gros et export", waAlt: "Écrivez-nous", ara: "Appeler", mesaj: "Demander nos produits", mesajAlt: "Prix et informations",
+    fr: { kaydir: "Faites défiler pour voir nos produits", gorev: "Fondateur · Tapis en gros et export", waAlt: "Écrivez-nous", ara: "Appeler", mesaj: "Demander nos produits", mesajAlt: "Prix et informations",
       konum: "Adresse et itinéraire", site: "Notre site web", rehber: "Enregistrer le contact", rehberAlt: "Ajoutez notre numéro", urunler: "Nos produits", tumu: "Tout voir →",
       u1: "Série Export", u2: "Tapis puzzle", u3: "Tapis polypropylène en série", u4: "Akik Palace Coral", wa: "Bonjour, je souhaite des informations sur vos produits." },
-    ka: { gorev: "დამფუძნებელი · ხალიჩები საბითუმოდ და ექსპორტი", waAlt: "მოგვწერეთ", ara: "დარეკვა", mesaj: "პროდუქციის შესახებ", mesajAlt: "ფასები და დეტალები",
+    ka: { kaydir: "ჩამოსქროლეთ პროდუქციის სანახავად", gorev: "დამფუძნებელი · ხალიჩები საბითუმოდ და ექსპორტი", waAlt: "მოგვწერეთ", ara: "დარეკვა", mesaj: "პროდუქციის შესახებ", mesajAlt: "ფასები და დეტალები",
       konum: "მისამართი და მარშრუტი", site: "ჩვენი ვებსაიტი", rehber: "კონტაქტის შენახვა", rehberAlt: "დაამატეთ ნომერი ტელეფონში", urunler: "ჩვენი პროდუქცია", tumu: "ყველა →",
       u1: "საექსპორტო სერია", u2: "პაზლ ხალიჩა", u3: "სერიული პოლიპ ხალიჩა", u4: "Akik Palace Coral", wa: "გამარჯობა, მსურს ინფორმაცია თქვენი პროდუქციის შესახებ." }
   };
@@ -189,11 +244,30 @@
     document.querySelectorAll(".urun").forEach((a) => { a.href = SITE + d + yol + a.dataset.u + "/"; });
     try { localStorage.setItem("emin-dil", d); } catch (e) {}
   }
-  document.getElementById("diller").addEventListener("click", (e) => { if (e.target.dataset.d) dilSec(e.target.dataset.d); });
-  let ilk = new URLSearchParams(location.search).get("dil");
-  try { ilk = ilk || localStorage.getItem("emin-dil"); } catch (e) {}
-  if (!ilk) { const n = (navigator.language || "tr").slice(0, 2); ilk = T[n] ? n : "en"; }
-  dilSec(T[ilk] ? ilk : "tr");
+  const kutu = document.getElementById("kutu");
+  document.getElementById("diller").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) dilSec(b.dataset.d); });
+  document.getElementById("secenek").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { dilSec(b.dataset.d); kutu.classList.remove("acik"); } });
+
+  // Dil: adres (?dil=) > daha önce seçilen > telefonun dili. Telefon Türkçe ise direkt Türkçe, değilse seçim kutusu.
+  const q = new URLSearchParams(location.search);
+  let ilk = q.get("dil"), kayitli = null;
+  try { kayitli = localStorage.getItem("emin-dil"); } catch (e) {}
+  ilk = ilk || (q.has("tel") ? null : kayitli);
+  const tel = (q.get("tel") || navigator.language || "en").slice(0, 2).toLowerCase();
+  if (ilk && T[ilk]) dilSec(ilk);
+  else if (tel === "tr") dilSec("tr");
+  else {
+    const o = T[tel] ? tel : "en";
+    dilSec(o);
+    try { localStorage.removeItem("emin-dil"); } catch (e) {}
+    document.querySelector('#secenek [data-d="' + o + '"]').classList.add("oneri");
+    kutu.classList.add("acik");
+  }
+
+  // "Aşağı kaydırın": ürünler görünene kadar altta durur
+  const kaydir = document.getElementById("kaydir"), hedef = document.getElementById("urunler-baslik");
+  kaydir.addEventListener("click", () => hedef.scrollIntoView({ behavior: "smooth", block: "start" }));
+  new IntersectionObserver(([g]) => { if (g.isIntersecting || g.boundingClientRect.top < 0) kaydir.classList.add("gizli"); else kaydir.classList.remove("gizli"); }).observe(hedef);
 </script>
 </body>
 </html>
