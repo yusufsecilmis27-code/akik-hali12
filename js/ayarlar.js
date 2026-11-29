@@ -19,11 +19,11 @@ const AYARLAR = {
   // Dosyaları img/hero klasörüne koyun. urun: o fotoğraftaki halının kodu (yazılırsa altta "Detay" linki çıkar).
   // Örnek: heroGorseller: [{ gorsel: "img/hero/1.jpg", mobil: "img/hero/1-mobil.jpg", urun: "SPT-001" }],
   heroGorseller: [
-    { gorsel: "img/hero/1.webp", urun: "AKS-001" },
-    { gorsel: "img/hero/2.webp" },
-    { gorsel: "img/hero/3.webp" },
-    { gorsel: "img/hero/4.webp" },
-    { gorsel: "img/hero/5.webp", urun: "AKS-001" }
+    { gorsel: "img/hero/1.webp", mobil: "img/hero/1-m.webp", urun: "AKS-001" },
+    { gorsel: "img/hero/2.webp", mobil: "img/hero/2-m.webp" },
+    { gorsel: "img/hero/3.webp", mobil: "img/hero/3-m.webp" },
+    { gorsel: "img/hero/4.webp", mobil: "img/hero/4-m.webp" },
+    { gorsel: "img/hero/5.webp", mobil: "img/hero/5-m.webp", urun: "AKS-001" }
   ],
   // heroGorseller boşsa bu ürünlerin fotoğrafları kullanılır
   heroUrunler: ["AKS-001", "AKS-002", "SPT-001", "SPT-002", "AKS-004"],

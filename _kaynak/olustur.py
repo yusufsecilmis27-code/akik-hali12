@@ -253,7 +253,12 @@ def ust_alt(L, aktif, alternatif):
     a = ALT.replace("<!--ALTMENU-->", altmenu)
     return u, a
 
-def bas(L, baslik, aciklama, adres, alternatif, ld=None, robots=None, og_tur="website", gorsel="/img/og.jpg"):
+# Ana sayfadaki ilk giriş fotoğrafı (js/ayarlar.js > heroGorseller[0]); 820 px eşiği app.js'deki <picture> ile aynı
+HERO_ON_YUKLE = '''
+  <link rel="preload" as="image" href="/img/o/hero/1.webp" fetchpriority="high" media="(min-width: 821px)">
+  <link rel="preload" as="image" href="/img/o/hero/1-m.webp" fetchpriority="high" media="(max-width: 820px)">'''
+
+def bas(L, baslik, aciklama, adres, alternatif, ld=None, robots=None, og_tur="website", gorsel="/img/og.jpg", on_yukle=""):
     alt = "".join(f'\n  <link rel="alternate" hreflang="{L2}" href="{SITE}{p}">' for L2, p in alternatif.items())
     if "tr" in alternatif and len(alternatif) > 1:
         alt += f'\n  <link rel="alternate" hreflang="x-default" href="{SITE}{alternatif.get("en", alternatif["tr"])}">'
@@ -278,7 +283,7 @@ def bas(L, baslik, aciklama, adres, alternatif, ld=None, robots=None, og_tur="we
   <meta property="og:description" content="{e(aciklama)}">
   <meta property="og:url" content="{SITE}{adres}">
   <meta property="og:image" content="{SITE}{gorsel}">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary_large_image">{on_yukle}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Tajawal:wght@400;500;700;800&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Georgian:wght@400;600;800&display=swap" rel="stylesheet">
@@ -360,7 +365,9 @@ def kaynak_sayfalar():
             baslik, aciklama = SEO[ad][L]
             ld = [ORG] if ad == "index" else []
             ld += sss_ld(dil_isle(govde, L))
-            head = bas(L, baslik, aciklama, yol(ad, L), alternatif, ld, robots="noindex" if ad == "kvkk" else None)
+            # Ana sayfa: giriş fotoğrafı JS ile eklendiği için tarayıcıya en başta haber verilir (hız)
+            on_yukle = HERO_ON_YUKLE if ad == "index" else ""
+            head = bas(L, baslik, aciklama, yol(ad, L), alternatif, ld, robots="noindex" if ad == "kvkk" else None, on_yukle=on_yukle)
             sayfa_yaz(L, yol(ad, L), head, govde, ad, alternatif)
 
 ETIKET = {  # sabit küçük metinler (en, tr) – diğer diller ceviri/*.json
