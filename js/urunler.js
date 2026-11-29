@@ -31,7 +31,8 @@ const URUNLER = [
   { kod: "AKS-014", ad: "1000 Tarak 16 Lanset", adEn: "1000 Reed 16 Lancet", tur: "Makine Halısı", malzeme: "", renk: "",
     ebatlar: ["150x230"], etiket: "seri", desenli: false,
     gorseller: ["img/seri/aks-014-01.jpg","img/seri/aks-014-02.jpg","img/seri/aks-014-03.jpg"],
-    hav: "16 lanset", agirlik: "1.300 g/m²",
+    hav: "16 lanset",
+    agirlik: "1.300 g/m²",
     aciklama: { tr: "1000 tarak makine halısı, 16 lanset hav. Depoda stoktan teslim.", en: "1000 reed machine-made carpet, 16 lancet pile. Delivered from warehouse stock." } },
 
   { kod: "AKS-015", ad: "1000 Tarak 18 Lanset", adEn: "1000 Reed 18 Lancet", tur: "Makine Halısı", malzeme: "", renk: "",
