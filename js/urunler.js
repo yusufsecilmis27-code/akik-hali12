@@ -27,22 +27,22 @@
   NOT: Ürün kodları (AKS-..., SPT-...) geçicidir; gerçek kodlarla değiştirin.
 */
 const URUNLER = [
-  // 1000 Tarak serisi, depo stok PDF'lerinden eklendi (29.11.2026)
+  // 1000 Tarak spot (depo stoğu), stok PDF'lerinden eklendi (29.11.2026)
   { kod: "AKS-014", ad: "1000 Tarak 16 Lanset", adEn: "1000 Reed 16 Lancet", tur: "Makine Halısı", malzeme: "", renk: "",
-    ebatlar: ["150x230"], etiket: "seri", desenli: false,
+    ebatlar: ["150x230"], etiket: "spot", desenli: false,
     gorseller: ["img/seri/aks-014-01.jpg","img/seri/aks-014-02.jpg","img/seri/aks-014-03.jpg"],
     hav: "16 lanset",
     agirlik: "1.300 g/m²",
     aciklama: { tr: "1000 tarak makine halısı, 16 lanset hav. Depoda stoktan teslim.", en: "1000 reed machine-made carpet, 16 lancet pile. Delivered from warehouse stock." } },
 
   { kod: "AKS-015", ad: "1000 Tarak 18 Lanset", adEn: "1000 Reed 18 Lancet", tur: "Makine Halısı", malzeme: "", renk: "",
-    ebatlar: ["91x400","150x230","200x300","250x350","300x400"], etiket: "seri", desenli: false,
+    ebatlar: ["91x400","150x230","200x300","250x350","300x400"], etiket: "spot", desenli: false,
     gorseller: ["img/seri/aks-015-01.jpg","img/seri/aks-015-02.jpg","img/seri/aks-015-03.jpg","img/seri/aks-015-04.jpg","img/seri/aks-015-05.jpg"],
     hav: "18 lanset", agirlik: "1.800 g/m²",
     aciklama: { tr: "1000 tarak makine halısı, 18 lanset hav. Depoda stoktan teslim.", en: "1000 reed machine-made carpet, 18 lancet pile. Delivered from warehouse stock." } },
 
   { kod: "AKS-016", ad: "1000 Tarak 20 Lanset", adEn: "1000 Reed 20 Lancet", tur: "Makine Halısı", malzeme: "", renk: "",
-    ebatlar: ["91x200","91x300","91x400","195x300","200x300","300x400"], etiket: "seri", desenli: false,
+    ebatlar: ["91x200","91x300","91x400","195x300","200x300","300x400"], etiket: "spot", desenli: false,
     gorseller: ["img/seri/aks-016-01.jpg","img/seri/aks-016-02.jpg","img/seri/aks-016-03.jpg","img/seri/aks-016-04.jpg","img/seri/aks-016-05.jpg","img/seri/aks-016-06.jpg"],
     hav: "20 lanset", agirlik: "2.100 g/m²",
     aciklama: { tr: "1000 tarak makine halısı, 20 lanset hav. Depoda stoktan teslim.", en: "1000 reed machine-made carpet, 20 lancet pile. Delivered from warehouse stock." } },

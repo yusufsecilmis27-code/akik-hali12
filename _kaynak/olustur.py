@@ -176,6 +176,7 @@ def nitelik_isle(s, L):
                      if AY.get(k) and AY[k].rstrip("/") not in ("https://instagram.com", "https://www.instagram.com"))
     s = s.replace('<div class="alt-linkler" id="sosyal"></div>', f'<div class="alt-linkler" id="sosyal">{sosyal}</div>')
     if AY.get("haritaLinki"): s = s.replace("data-harita", f'data-harita src="{AY["haritaLinki"]}"')
+    if AY.get("yolTarifi"): s = s.replace("data-yol-tarifi", f'data-yol-tarifi href="{AY["yolTarifi"]}"')
     return s
 
 def link_isle(s, L):
@@ -245,7 +246,11 @@ def ust_alt(L, aktif, alternatif):
     altmenu = "".join(f'<a href="{s}.html"><span data-l="en">{en}</span><span data-l="tr">{tr}</span></a>' for s, en, tr in MENU)
     if L == "tr": altmenu += '<a href="il81.html">81 İle Toptan Halı</a>'
     if PAZAR: altmenu += f'<a href="pazar.html">{e(PAZAR["metin"]["link"][L])}</a>'
-    if FUAR and BUGUN < FUAR["bitis"]: altmenu += '<a href="fuar.html">ICFE 2027</a>'
+    if FUAR and BUGUN < FUAR["bitis"]:
+        # Fuar bitene kadar üst menüde ve footer'da öne çıkan altın buton (data-bitis: tarih geçince JS de kaldırır)
+        ist = "İstanbul" if L == "tr" else "Istanbul"
+        menu = f'<a class="icfe-hap" href="fuar.html" data-bitis="{FUAR["bitis"]}">ICFE 2027</a>' + menu
+        altmenu = f'<a class="icfe-hap" href="fuar.html" data-bitis="{FUAR["bitis"]}">ICFE 2027 · {ist}</a>' + altmenu
     diller = f'<details class="dil-sec"><summary aria-label="Language">{L.upper()}</summary><div class="dil-liste">' + "".join(
         f'<a href="{alternatif.get(L2) or yol("index", L2)}" hreflang="{L2}" lang="{L2}"{" class=\"aktif\"" if L2 == L else ""}>{DIL_AD[L2]} <small>{L2.upper()}</small></a>'
         for L2 in DILLER) + "</div></details>"
