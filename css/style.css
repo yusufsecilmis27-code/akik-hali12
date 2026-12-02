@@ -616,3 +616,8 @@ html[lang="ka"] :is(h1, h2, h3, p, span, a, button, li, dt, dd, b, summary) { le
 .alt a.icfe-hap { align-self: flex-start; margin: 2px 0 6px; font-size: .9rem; }
 body.ust-seffaf .menu a.icfe-hap { color: #1c1a17; }
 @media (max-width: 820px) { .menu a.icfe-hap { align-self: flex-start; margin: 8px 0 4px; padding: 8px 16px; } body.ust-seffaf .menu.acik a.icfe-hap { color: #1c1a17; } }@media (min-width: 821px) and (max-width: 1180px) { .menu a.icfe-hap { display: none; } }
+
+/* Blog yazısı içi foto galerisi */
+.yazi-galeri { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 18px 0 8px; }
+.yazi-galeri img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; display: block; }
+@media (max-width: 640px) { .yazi-galeri { grid-template-columns: 1fr 1fr; } }
