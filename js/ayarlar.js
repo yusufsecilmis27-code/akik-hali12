@@ -55,10 +55,10 @@ const AYARLAR = {
 
   // İHRACAT KOŞULLARI
   ihracat: {
-    moq: { tr: "En az 1 adet 20' konteyner. Model ve ebatlar karışık yüklenebilir.", en: "Minimum one 20' container. Designs and sizes can be mixed.", ar: "الحد الأدنى حاوية واحدة 20 قدمًا. يمكن تشكيل التصاميم والمقاسات." },
+    moq: { tr: "Alt sınır yok: 1 balyadan onlarca konteynere. Ürün ve ebatlar karışık yüklenebilir.", en: "No minimum: from one bale to dozens of containers. Products and sizes can be mixed.", ar: "لا حد أدنى: من بالة واحدة حتى عشرات الحاويات. يمكن خلط المنتجات والمقاسات." },
     teslimSekli: { tr: "EXW, FOB (Mersin / İstanbul), CIF", en: "EXW, FOB (Mersin / Istanbul), CIF", ar: "EXW، FOB (مرسين / إسطنبول)، CIF" },
-    odeme: { tr: "T/T: %30 peşin, %70 yükleme öncesi. Akreditif (L/C) görüşülebilir.", en: "T/T: 30% advance, 70% before loading. L/C negotiable.", ar: "تحويل بنكي: 30% مقدمًا و70% قبل التحميل. الاعتماد المستندي (L/C) قابل للنقاش." },
-    sure: { tr: "Stok ürünler 7–10 gün, üretim siparişleri 25–35 gün.", en: "Stock items 7–10 days, production orders 25–35 days.", ar: "منتجات المخزون 7–10 أيام، وطلبات الإنتاج 25–35 يومًا." },
+    odeme: { tr: "Üretim siparişlerinde %35 peşin, kalanı yükleme tamamlandığında. Stok ürünler kapora ile ayrılır. Vadeli satış yoktur.", en: "Production orders: 35% advance, balance when loading is completed. Stock items are reserved with a deposit. No credit terms.", ar: "طلبيات الإنتاج: 35% مقدمًا والباقي عند اكتمال التحميل. تُحجز منتجات المخزون بعربون. لا بيع بالآجل." },
+    sure: { tr: "Stok ürünler 7–10 gün, üretim siparişleri ortalama 15–21 gün.", en: "Stock items 7–10 days, production orders 15–21 days on average.", ar: "منتجات المخزون 7–10 أيام، وطلبات الإنتاج 15–21 يومًا في المتوسط." },
     belgeler: { tr: "Ticari fatura, çeki listesi, menşe şahadetnamesi, EUR.1 / A.TR, Form A", en: "Commercial invoice, packing list, certificate of origin, EUR.1 / A.TR, Form A", ar: "فاتورة تجارية، قائمة تعبئة، شهادة منشأ، EUR.1 / A.TR، Form A" },
     ozelEtiket: { tr: "Kendi markanızla etiket, ambalaj ve özel ebat üretimi.", en: "Private label, custom packaging and custom sizes.", ar: "إنتاج بعلامتك التجارية، وتغليف خاص، ومقاسات حسب الطلب." }
   },
