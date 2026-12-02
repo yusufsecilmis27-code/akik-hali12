@@ -583,7 +583,7 @@ def kok_sayfalar():
     alt = "".join(f'<link rel="alternate" hreflang="{L}" href="{SITE}/{L}/">' for L in DILLER)
     yaz(os.path.join(KOK, "index.html"), f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emin Seçilmiş Carpet – Toptan Halı / Wholesale Carpets from Turkey</title>
+<title>Akik Halı: Emin Seçilmiş Carpet – Toptan Halı / Wholesale Carpets from Turkey</title>
 <meta name="description" content="{e(SEO["index"]["tr"][1])}">
 <link rel="canonical" href="{SITE}/">{alt}<link rel="alternate" hreflang="x-default" href="{SITE}/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
