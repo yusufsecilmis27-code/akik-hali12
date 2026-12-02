@@ -25,7 +25,7 @@
  "Domestic": {"ru": "По Турции", "fr": "Turquie", "ka": "თურქეთში"},
  "Domestic wholesale": {"ru": "Опт по Турции", "fr": "Vente en gros en Turquie", "ka": "საბითუმო გაყიდვა თურქეთში"},
  "EXW, FOB (Mersin / Istanbul), CIF": {"ru": "EXW, FOB (Мерсин / Стамбул), CIF", "fr": "EXW, FOB (Mersin / Istanbul), CIF", "ka": "EXW, FOB (მერსინი / სტამბოლი), CIF"},
- "Akik Halı · Emin Seçilmiş Carpet<br>Selling wonders to the world": {"ru": "Akik Halı · Emin Seçilmiş Carpet<br>Продаём чудеса всему миру", "fr": "Akik Halı · Emin Seçilmiş Carpet<br>Nous vendons des merveilles au monde entier", "ka": "Akik Halı · Emin Seçilmiş Carpet<br>მსოფლიოს საოცრებებს ვყიდით"},
+ "Akik Halı: Emin Seçilmiş<br>Selling wonders to the world": {"ru": "Akik Halı: Emin Seçilmiş<br>Продаём чудеса всему миру", "fr": "Akik Halı: Emin Seçilmiş<br>Nous vendons des merveilles au monde entier", "ka": "Akik Halı: Emin Seçilmiş<br>მსოფლიოს საოცრებებს ვყიდით"},
  "Export": {"ru": "Экспорт", "fr": "Export", "ka": "ექსპორტი"},
  "Export FAQ": {"ru": "Вопросы об экспорте", "fr": "FAQ export", "ka": "ექსპორტის კითხვები"},
  "Export documents": {"ru": "Экспортные документы", "fr": "Documents d'export", "ka": "ექსპორტის დოკუმენტები"},

@@ -28,7 +28,7 @@ const AR = {
 
   // Ana sayfa
   "Serving you for over 10 years": "في خدمتكم منذ أكثر من 10 سنوات",
-  "Akik Halı · Emin Seçilmiş Carpet<br>Selling wonders to the world": "Akik Halı · Emin Seçilmiş Carpet<br>نبيع الروائع إلى العالم",
+  "Akik Halı: Emin Seçilmiş<br>Selling wonders to the world": "Akik Halı: Emin Seçilmiş<br>نبيع الروائع إلى العالم",
   "Series production and stock rugs for importers, retailers and hotel projects. Container loads abroad, fast wholesale delivery across Türkiye.": "إنتاج متسلسل وسجاد جاهز من المخزون للمستوردين والمتاجر ومشاريع الفنادق. شحن بالحاويات إلى الخارج وتوريد سريع بالجملة داخل تركيا.",
   "Get price list": "اطلب قائمة الأسعار",
   "View collection": "تصفّح المنتجات",

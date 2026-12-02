@@ -314,6 +314,7 @@ def sayfa_yaz(L, adres, head, govde, aktif, alternatif):
 
 HARITA = []
 ORG = {"@context": "https://schema.org", "@type": ["Organization", "LocalBusiness"], "name": "Emin Seçilmiş Carpet",
+       "alternateName": ["Akik Halı", "Akik Hali", "Akik Halı: Emin Seçilmiş"],
        "legalName": AY.get("unvan"), "url": SITE + "/", "logo": SITE + "/img/logo.png", "image": SITE + "/img/og.jpg",
        "telephone": "+90 544 536 10 33", "address": {"@type": "PostalAddress", "streetAddress": "Başpınar OSB, Vali Muammer Güler Blv. OSB 2. Bölge No: 28/A",
        "postalCode": "27600", "addressLocality": "Şehitkamil", "addressRegion": "Gaziantep", "addressCountry": "TR"},
