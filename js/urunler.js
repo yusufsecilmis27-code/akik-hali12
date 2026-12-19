@@ -27,6 +27,13 @@
   NOT: Ürün kodları (AKS-..., SPT-...) geçicidir; gerçek kodlarla değiştirin.
 */
 const URUNLER = [
+  // Ürün Ekle uygulamasından eklendi (19.12.2026, Emin Seçilmiş)
+  { kod: "AKS-017", ad: "Akik Halı Özel Seri - Sadece Sipariş", adEn: "Akik Carpet – Exclusive Collection Available by Special Order Only", tur: "Makine Halısı", malzeme: "", renk: "",
+    ebatlar: ["İstenilen ebatta üretim","80x150","120x180","100x200","160x230","200x290","240x340","300x400"], etiket: "seri", desenli: true,
+    gorseller: ["img/seri/aks-017-01.jpg","img/seri/aks-017-02.jpg","img/seri/aks-017-03.jpg","img/seri/aks-017-04.jpg","img/seri/aks-017-05.jpg","img/seri/aks-017-06.jpg","img/seri/aks-017-07.jpg","img/seri/aks-017-08.jpg","img/seri/aks-017-09.jpg","img/seri/aks-017-10.jpg","img/seri/aks-017-11.jpg","img/seri/aks-017-12.jpg"],
+    agirlik: "1,3 kg/m² veya 2 kg/m²",
+    aciklama: { tr: "Akik Halı – Özel Üretim Serisi\n\nAkik Halı özel üretim serisi, kaliteli malzeme yapısı ve özenli üretim anlayışıyla hazırlanmaktadır. Flosh iplik kullanılarak üretilen halılarımız, kendine özgü çöken hav yapısıyla farklı bir doku ve görünüm sunar.\n\nÜrün Özellikleri:\n- 1300 gr ve 2000 gr seçenekleri\n- Pamuk atkı ve çözgü yapısı\n- Flosh iplik kullanımı\n- Özel çöken hav tasarımı\n- Sipariş üzerine üretim\nAkik Halı – Kaliteyi ve estetiği bir araya getiren özel koleksiyon.", en: "" } },
+
   // 1000 Tarak spot (depo stoğu), stok PDF'lerinden eklendi (29.11.2026)
   { kod: "AKS-014", ad: "1000 Tarak 16 Lanset", adEn: "1000 Reed 16 Lancet", tur: "Makine Halısı", malzeme: "", renk: "",
     ebatlar: ["150x230"], etiket: "spot", desenli: false,
